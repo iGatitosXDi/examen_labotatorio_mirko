@@ -50,10 +50,7 @@ for ($anio = 2000; $anio <= 2100; $anio++) {
           </div>
         <?php endforeach; ?>
       </div>
-
-      <div class="alert alert-secondary mt-3 text-center">
-        <strong>Regla:</strong> El año <strong>2000</strong> sí es bisiesto (divisible entre 400), pero el <strong>2100</strong> no lo es (divisible entre 100, pero no entre 400).
-      </div>
+        
     </main>
   </body>
 </html>
